@@ -188,6 +188,12 @@ I am also doing <b>DevOps</b> and some <b>Data Science</b>.
             <td>Twitch Companion browser extension : https:&#x2F;&#x2F;addons.mozilla.org&#x2F;fr&#x2F;firefox&#x2F;addon&#x2F;twitch-companion&#x2F;</td>
         </tr>
         <tr>
+            <td><a href="https:&#x2F;&#x2F;github.com&#x2F;LPauzies&#x2F;Upkeep"><b>Upkeep</b></a></td>
+            <td><img alt="Stars" src="https://img.shields.io/github/stars/LPauzies&#x2F;Upkeep?style=flat&labelColor=343b41"/></td>
+            <td><img alt="Forks" src="https://img.shields.io/github/forks/LPauzies&#x2F;Upkeep?style=flat&labelColor=343b41"/></td>
+            <td>An endstep extension to make it better</td>
+        </tr>
+        <tr>
             <td><a href="https:&#x2F;&#x2F;github.com&#x2F;LPauzies&#x2F;dagster"><b>dagster</b></a></td>
             <td><img alt="Stars" src="https://img.shields.io/github/stars/LPauzies&#x2F;dagster?style=flat&labelColor=343b41"/></td>
             <td><img alt="Forks" src="https://img.shields.io/github/forks/LPauzies&#x2F;dagster?style=flat&labelColor=343b41"/></td>
@@ -198,12 +204,6 @@ I am also doing <b>DevOps</b> and some <b>Data Science</b>.
             <td><img alt="Stars" src="https://img.shields.io/github/stars/LPauzies&#x2F;finals-shooting-simulator?style=flat&labelColor=343b41"/></td>
             <td><img alt="Forks" src="https://img.shields.io/github/forks/LPauzies&#x2F;finals-shooting-simulator?style=flat&labelColor=343b41"/></td>
             <td>A Finals Shooting Simulator designed for Professional trainers.</td>
-        </tr>
-        <tr>
-            <td><a href="https:&#x2F;&#x2F;github.com&#x2F;LPauzies&#x2F;home-network-monitoring"><b>home-network-monitoring</b></a></td>
-            <td><img alt="Stars" src="https://img.shields.io/github/stars/LPauzies&#x2F;home-network-monitoring?style=flat&labelColor=343b41"/></td>
-            <td><img alt="Forks" src="https://img.shields.io/github/forks/LPauzies&#x2F;home-network-monitoring?style=flat&labelColor=343b41"/></td>
-            <td>Monitor your network at home</td>
         </tr>
   </tbody>
 </table>
@@ -224,7 +224,7 @@ I am also doing <b>DevOps</b> and some <b>Data Science</b>.
 
 ---
 <h5 align="center">This README file is updated every day.</h5>
-<h5 align="center">Last refresh: Friday, 11 December at 13:47 CET</h5>
+<h5 align="center">Last refresh: Saturday, 12 December at 13:57 CET</h5>
 <br>
 <p align="center">
     <img src="https://github.com/LPauzies/LPauzies/actions/workflows/main.yaml/badge.svg" />
