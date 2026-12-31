@@ -182,16 +182,16 @@ I am also doing <b>DevOps</b> and some <b>Data Science</b>.
             <td>i18n implementation as package for international applications : https:&#x2F;&#x2F;pypi.org&#x2F;project&#x2F;i18n-generator</td>
         </tr>
         <tr>
-            <td><a href="https:&#x2F;&#x2F;github.com&#x2F;LPauzies&#x2F;twitch-companion"><b>twitch-companion</b></a></td>
-            <td><img alt="Stars" src="https://img.shields.io/github/stars/LPauzies&#x2F;twitch-companion?style=flat&labelColor=343b41"/></td>
-            <td><img alt="Forks" src="https://img.shields.io/github/forks/LPauzies&#x2F;twitch-companion?style=flat&labelColor=343b41"/></td>
-            <td>Twitch Companion browser extension : https:&#x2F;&#x2F;addons.mozilla.org&#x2F;fr&#x2F;firefox&#x2F;addon&#x2F;twitch-companion&#x2F;</td>
-        </tr>
-        <tr>
             <td><a href="https:&#x2F;&#x2F;github.com&#x2F;LPauzies&#x2F;Upkeep"><b>Upkeep</b></a></td>
             <td><img alt="Stars" src="https://img.shields.io/github/stars/LPauzies&#x2F;Upkeep?style=flat&labelColor=343b41"/></td>
             <td><img alt="Forks" src="https://img.shields.io/github/forks/LPauzies&#x2F;Upkeep?style=flat&labelColor=343b41"/></td>
             <td>An endstep extension to make it better</td>
+        </tr>
+        <tr>
+            <td><a href="https:&#x2F;&#x2F;github.com&#x2F;LPauzies&#x2F;twitch-companion"><b>twitch-companion</b></a></td>
+            <td><img alt="Stars" src="https://img.shields.io/github/stars/LPauzies&#x2F;twitch-companion?style=flat&labelColor=343b41"/></td>
+            <td><img alt="Forks" src="https://img.shields.io/github/forks/LPauzies&#x2F;twitch-companion?style=flat&labelColor=343b41"/></td>
+            <td>Twitch Companion browser extension : https:&#x2F;&#x2F;addons.mozilla.org&#x2F;fr&#x2F;firefox&#x2F;addon&#x2F;twitch-companion&#x2F;</td>
         </tr>
         <tr>
             <td><a href="https:&#x2F;&#x2F;github.com&#x2F;LPauzies&#x2F;dagster"><b>dagster</b></a></td>
@@ -224,7 +224,7 @@ I am also doing <b>DevOps</b> and some <b>Data Science</b>.
 
 ---
 <h5 align="center">This README file is updated every day.</h5>
-<h5 align="center">Last refresh: Wednesday, 30 December at 05:07 CET</h5>
+<h5 align="center">Last refresh: Thursday, 31 December at 05:18 CET</h5>
 <br>
 <p align="center">
     <img src="https://github.com/LPauzies/LPauzies/actions/workflows/main.yaml/badge.svg" />
